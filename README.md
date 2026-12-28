@@ -34,13 +34,9 @@
 
 <br />
 
-<!-- Adaptive Light / Dark Hero Preview -->
+<!-- Main Hero Preview (Light Mode) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="screenshots/desktop_dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="screenshots/desktop_light.png" />
-    <img src="screenshots/desktop_dark.png" alt="Taranim Online Desktop Preview" width="96%" />
-  </picture>
+  <img src="screenshots/desktop_light.png" alt="Taranim Online Desktop Preview" width="96%" />
 </p>
 
 ---
